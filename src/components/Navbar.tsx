@@ -18,7 +18,9 @@ const Navbar = () => {
     <header className="fixed top-0 left-0 right-0 z-40 bg-navy-dark/95 backdrop-blur-md border-b border-primary-foreground/5">
       <div className="container flex items-center justify-between h-16">
         <a href="#" className="flex items-center gap-2">
-          <img src={logo} alt="PouyeTrans logo" className="w-7 h-7 object-contain" />
+          <div className="w-9 h-9 rounded-lg overflow-hidden ring-1 ring-white/10 shadow-sm shrink-0 bg-white/5">
+            <img src={logo} alt="PouyeTrans logo" className="w-full h-full object-cover object-center scale-110" />
+          </div>
           <span className="text-lg font-extrabold text-primary-foreground tracking-tight">
             POUYE<span className="text-gradient">TRANS</span>
           </span>

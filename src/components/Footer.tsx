@@ -11,7 +11,9 @@ const Footer = () => {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <img src={logo} alt="PouyeTrans logo" className="w-7 h-7 object-contain" />
+              <div className="w-9 h-9 rounded-lg overflow-hidden ring-1 ring-white/10 shadow-sm shrink-0 bg-white/5">
+                <img src={logo} alt="PouyeTrans logo" className="w-full h-full object-cover object-center scale-110" />
+              </div>
               <span className="text-xl font-extrabold tracking-tight">
                 POUYE<span className="text-gradient">TRANS</span>
               </span>
