@@ -1,5 +1,5 @@
 import { Phone, MessageCircle, Mail } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/master-exterior.jpg";
 
 const Footer = () => {
   const phoneNumber = "+221771110168";

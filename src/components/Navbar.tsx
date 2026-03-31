@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Phone, Menu, X } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/master-exterior.jpg";
 
 const navLinks = [
   { label: "Véhicule", href: "#vehicule" },
